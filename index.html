@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+
+    
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <body>
+        <div class="layout">
+
+            <div class = "sidebar"> 
+                <img src = "images/cute_pic.jpeg" alt = "us_cuties">
+                <img src = "images/hearts.jpg" alt = "mwah">
+                <img src = "images/pretty_car_pic.jpeg" alt = "sexy gal">
+                <div class = sexy_gal> 
+                    <img src = "images/sexy_gal.png">
+                </div>
+                <img src = "images/amy.jpeg" alt = "sexy gal">
+                <img src= "images/fish.jpeg">
+                <img src = "images/rooftop.jpeg" alt = "charles!">
+                <img src = "images/silly_selfie3.jpeg">
+                <img src = "images/pyro_baby.jpeg">
+            </div>
+        
+            <div class = "main">
+                <img src = "images/merry_christmas.png" alt = "merry christmas!">
+
+                <div class = "main_header">
+                    <p> given the norm of constantly one-upping eachother i have decided to make this 
+                    fabulous christmas card. Which, just like me, is full of character, wit and charm ;) </p>
+                </div>
+               
+                <div class = "main_body">
+                    
+                    <p>dear my pookie, </p> 
+                    
+                    <p>I love you endlessly. The journey we've embarked on
+                    is unlike any other I've ever had. With our ups and downs, sharp left turns 
+                    (and infrequent sudden dropouts) it is certainly one for the ages. 
+                    if I ever had to do it again, I would do it just the same. </p> 
+                    
+                    <p>You're the most batshit-drop-dead-gorgeous-funny-clever-badass fire type ive ever met (teehee). 
+                    But in your madness, you find a perplexing way to be my calm,
+                    my Christmas island in a Christmas storm... perhaps.
+                    From Connections to haikus, from upwelling to the genera of bluebottle, 
+                    it's the time we share that I treasure the most.</p>
+
+                    <p>In this past year, I have seen you flower.
+                      I am so proud of you, your growth, and your achievements.</p>
+
+                    <p>Never stop being crazy,</p>
+                    
+                    <p>yours,</p> 
+
+                    <p>Jay</p>
+
+                </div>  
+               
+                <button class = "button" onclick="openMessage()">
+                    Click Me!
+                </button>
+
+                <dialog class = "popup" id="popup">
+                <h1> ツ haiku ツ</h1>
+                    <p>dear my pookie-wook<br>
+                    a new year has become us<br>
+                    cannot wait for more</p>
+
+                    <button onclick= "closeMessage()">
+                        close
+                    </button>
+                </dialog>
+
+                  
+            </div>
+        
+            <div class = "sidebar"> 
+                <img src = "images/angry_dog_walk.jpeg" alt = "dog_walk_pic">
+                <div class = "tree_gif"> 
+                    <img src = "gif/chrismas_tree_2.gif" alt = "tree!">
+                </div>
+                <img src = "images/amy_sleeping.jpeg" alt = "charles!">
+                <img src = "images/thumbs_up.png" alt = "silly billly">
+                <img src = "images/pyro_amy.jpeg" alt = "pyro">
+                <img src = "images/silly_selfie1.jpeg" alt = "silly billly">
+                <img src = "gif/whale_shark.gif">
+                <img src = "images/silly_selfie4.jpeg">
+                
+         
+            </div>
+        </div>
+
+        <script>
+        function openMessage() {
+            document.getElementById("popup").showModal();
+        }
+        function closeMessage() {
+            document.getElementById("popup").close();
+        }
+        </script>
+
+
+    </body>
+</html>
